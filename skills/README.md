@@ -9,16 +9,10 @@
 スキルを使うプロジェクトのルートで実行する。
 
 ```bash
-pnpx skills add https://github.com/ryotaKFC/ryotaKFC/tree/vscode-task-setup/skills/vscode-task-setup --skill vscode-task-setup -a codex
+pnpx skills add ryotaKFC/ryotaKFC --skill vscode-task-setup -a codex
 ```
 
 `pnpx` の代わりに `npx` でも実行できる。`-a codex` は Codex をインストール先に指定するオプション。
-
-`main` にマージされた後は、リポジトリ名だけで指定できる。
-
-```bash
-pnpx skills add ryotaKFC/ryotaKFC --skill vscode-task-setup -a codex
-```
 
 ### Usage
 
